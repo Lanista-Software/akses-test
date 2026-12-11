@@ -1,0 +1,1 @@
+import{E as n,k as o,G as r,u,H as c,h as a}from"./Dtj1FKuC.js";function p(){const t=o();return n(t.public["nuxt-schema-org"],{scriptAttributes:{}})}function h(t){const s=p(),e=r(),i={type:"application/ld+json",key:"schema-org-graph",nodes:c(t)?a(()=>e.runWithContext(()=>t.value)):t,tagPriority:"high",...s.scriptAttributes};if(s?.reactive)return u({script:[i]})}export{h as u};

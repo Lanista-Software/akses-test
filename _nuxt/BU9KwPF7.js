@@ -1,0 +1,2 @@
+const i=s=>s.replace(/\*\*(.+?)\*\*|__(.+?)__|\*(.+?)\*/g,"$1$2$3").replace(/\[(.+?)\]\((.+?)\)/g,"$1").trim();function p(s){return s.trim().split(/\n{2,}/).filter(Boolean).map(t=>{const r=t.split(`
+`).map(e=>e.trim()).filter(Boolean);return r.every(e=>/^[-*]\s+/.test(e))?{type:"ul",items:r.map(e=>i(e.replace(/^[-*]\s+/,"")))}:r.every(e=>/^\d+\.\s+/.test(e))?{type:"ol",items:r.map(e=>i(e.replace(/^\d+\.\s+/,"")))}:t.startsWith("### ")?{type:"h3",text:i(t.slice(4))}:t.startsWith("## ")?{type:"h2",text:i(t.slice(3))}:{type:"p",text:i(r.join(" "))}})}export{p};

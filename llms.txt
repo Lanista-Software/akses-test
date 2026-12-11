@@ -1,0 +1,48 @@
+# Akses Açık Hava & Endüstriyel Reklamcılık
+
+> Kutu harften cephe giydirmeye, dijital baskıdan iş güvenliği levhalarına kadar her işi yerinde ölçü, tasarım, üretim ve montajla tek elden teslim ediyoruz. Çerkezköy, Kapaklı, Saray, Velimeşe ve Ergene'de hizmetinizdeyiz.
+
+Akses Reklam, Çerkezköy / Tekirdağ merkezli; tabela, kutu harf, cephe giydirme, dijital baskı, ürün standı ve iş güvenliği levhalarını tasarlayan, üreten ve monte eden bir reklam üretim firmasıdır. Çerkezköy, Kapaklı, Çorlu, Ergene (Velimeşe), Saray ve Trakya bölgesine hizmet verir.
+
+## İletişim
+
+- Adres: Fatih Mahallesi, Gizem Sokak No:1, Çerkezköy / Tekirdağ, 59500
+- Telefon: +90 282 726 88 08
+- Mobil / WhatsApp: +90 544 839 94 23
+- E-posta: info@aksesreklam.com.tr
+- Çalışma saatleri: Pazartesi-Cumartesi 08:30-18:30
+- Teklif formu: https://lanista-software.github.io/akses-test/iletisim
+
+## Hizmetler
+
+- [Kutu Harf Tabela](https://lanista-software.github.io/akses-test/hizmetler/kutu-harf-tabela): Pleksi, paslanmaz ve alüminyum; ışıklı ya da ışıksız kutu harf üretimi ve montajı.
+- [Tabela ve Pano](https://lanista-software.github.io/akses-test/hizmetler/tabela-ve-pano): Işıklı tabela, totem, billboard ve iç mekân panoları; dış hava koşullarına dayanıklı.
+- [Cephe Giydirme](https://lanista-software.github.io/akses-test/hizmetler/cephe-giydirme): Fabrika, mağaza ve bina cepheleri için kompozit panel ve mesh baskı giydirme.
+- [Dijital Baskı](https://lanista-software.github.io/akses-test/hizmetler/dijital-baski): Branda, vinil, folyo ve afiş baskı; araç ve cam giydirme için geniş format üretim.
+- [İş Güvenliği Levhaları](https://lanista-software.github.io/akses-test/hizmetler/is-guvenligi-levhalari): Yasak, uyarı, KKD ve acil çıkış levhaları; PVC, dekota ya da galvaniz sac, her ebatta.
+- [Ürün Standı ve Display](https://lanista-software.github.io/akses-test/hizmetler/urun-standi): Mağaza, market ve fuarlar için markaya özel ürün teşhir standı ve display üretimi.
+
+## Sık sorulan sorular
+
+### Tabela fiyatı nasıl belirlenir?
+
+Fiyatı ölçü, malzeme, aydınlatma ve montaj koşulları belirler. Örneğin ışıklı kutu harf, aynı ölçüdeki ışıksız vinil tabeladan daha pahalıdır; yüksek cephe veya çatı montajı da vinç ihtiyacı nedeniyle fiyatı artırır. Yerinde keşif ya da gönderdiğiniz ölçü ve fotoğraflardan sonra kalem kalem fiyat veriyoruz.
+
+### Hangi bölgelere hizmet veriyorsunuz?
+
+Çerkezköy merkezli atölyemizden Kapaklı, Saray, Velimeşe, Ergene ve Çorlu başta olmak üzere Tekirdağ genelinde keşif, üretim ve montaj yapıyoruz. Büyük projelerde Trakya dışında da uygulama planlıyor, iş güvenliği levhası ve baskı siparişlerini Türkiye'nin her yerine kargoyla gönderiyoruz.
+
+### Tabela ve reklam ürünlerinde hangi malzemeleri kullanıyorsunuz?
+
+İşe göre pleksiglas, dekota (PVC köpük levha), paslanmaz çelik, galvaniz sac, alüminyum kompozit panel ve alüminyum profil kullanıyoruz. İç mekânda hafif ve ekonomik PVC ya da dekota, dış cephede ise hava koşullarına dayanıklı kompozit, paslanmaz ve alüminyum öneriyoruz.
+
+### Tabela kaç günde hazır olur?
+
+Basit vinil ve dijital baskı işleri genellikle 2–3 iş gününde, kutu harf ve ışıklı tabelalar 5–10 iş gününde, totem ve cephe uygulamaları ise projeye göre 2–4 haftada tamamlanır. Kesin teslim tarihini tasarım onayıyla birlikte yazılı olarak veriyoruz.
+
+## Sayfalar
+
+- [Kurumsal](https://lanista-software.github.io/akses-test/kurumsal)
+- [Hizmetler](https://lanista-software.github.io/akses-test/hizmetler)
+- [Projeler](https://lanista-software.github.io/akses-test/projeler)
+- [İletişim](https://lanista-software.github.io/akses-test/iletisim)
